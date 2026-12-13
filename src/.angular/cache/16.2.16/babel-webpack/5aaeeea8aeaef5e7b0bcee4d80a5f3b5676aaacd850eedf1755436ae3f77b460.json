@@ -1,0 +1,1 @@
+{"ast":null,"code":"export const environment = {\n  production: true,\n  APP_DI_CONFIG: {\n    URL_PATH: '/',\n    URL_LOCALPATH: 'http://localhost:59939/',\n    MODULE_PATH: '',\n    GRANT_TYPE: 'password'\n  }\n};","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

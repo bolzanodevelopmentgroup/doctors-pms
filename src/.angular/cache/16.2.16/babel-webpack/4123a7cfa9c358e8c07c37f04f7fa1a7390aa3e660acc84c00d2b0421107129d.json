@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class Module {\n  constructor(ModuleId, ModuleName, IsModuleAccess) {\n    this.ModuleId = ModuleId;\n    this.ModuleName = ModuleName;\n    this.IsModuleAccess = IsModuleAccess;\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

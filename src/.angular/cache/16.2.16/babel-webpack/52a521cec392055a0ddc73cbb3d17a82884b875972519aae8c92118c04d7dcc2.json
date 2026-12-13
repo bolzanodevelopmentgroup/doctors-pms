@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class Service {\n  constructor(ServiceId, ServiceName) {\n    this.ServiceId = ServiceId;\n    this.ServiceName = ServiceName;\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

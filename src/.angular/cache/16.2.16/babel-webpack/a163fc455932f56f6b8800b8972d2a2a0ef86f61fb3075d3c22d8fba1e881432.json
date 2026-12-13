@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class User {\n  constructor(UserId, UserName, UserPassword, UserRole, UserRoleId) {\n    this.UserId = UserId;\n    this.UserName = UserName;\n    this.UserPassword = UserPassword;\n    this.UserRole = UserRole;\n    this.UserRoleId = UserRoleId;\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

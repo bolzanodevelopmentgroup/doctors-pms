@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class Organization {\n  constructor(OrgId, OrgName, OrgAddress, OrgContactNo) {\n    this.OrgId = OrgId;\n    this.OrgName = OrgName;\n    this.OrgAddress = OrgAddress;\n    this.OrgContactNo = OrgContactNo;\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

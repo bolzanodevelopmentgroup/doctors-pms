@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class Observation {\n  constructor(ObservationId, ObservationDetail) {\n    this.ObservationId = ObservationId;\n    this.ObservationDetail = ObservationDetail;\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

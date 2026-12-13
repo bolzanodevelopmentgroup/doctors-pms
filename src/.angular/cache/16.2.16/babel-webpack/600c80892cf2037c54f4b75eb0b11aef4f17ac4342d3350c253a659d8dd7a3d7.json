@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class TimeSlot {\n  constructor(SlotId, SlotDescription) {\n    this.SlotId = SlotId;\n    this.SlotDescription = SlotDescription;\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

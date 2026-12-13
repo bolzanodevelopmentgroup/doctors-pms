@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class Role {\n  constructor(RoleId, RoleName) {\n    this.RoleId = RoleId;\n    this.RoleName = RoleName;\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

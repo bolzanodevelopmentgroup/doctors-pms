@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class MedicalHistory {\n  constructor(MedHistoryId, MedHistoryHeaderText, MedHistoryDiscription) {\n    this.MedHistoryId = MedHistoryId;\n    this.MedHistoryHeaderText = MedHistoryHeaderText;\n    this.MedHistoryDiscription = MedHistoryDiscription;\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

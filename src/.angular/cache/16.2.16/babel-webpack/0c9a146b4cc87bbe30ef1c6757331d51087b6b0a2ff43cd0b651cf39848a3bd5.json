@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class Complaint {\n  constructor(ChiefComplaintId, ChiefComplaintDetail) {\n    this.ChiefComplaintId = ChiefComplaintId;\n    this.ChiefComplaintDetail = ChiefComplaintDetail;\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}
